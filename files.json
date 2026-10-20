@@ -1,6 +1,21 @@
 {
   "files": [
     {
+      "id": "多ai项目协作模板-20261020-v1-0-0",
+      "name": "多AI项目协作模板-20261020",
+      "version": "v1.0.0",
+      "releaseTag": "多ai项目协作模板-20261020-v1-0-0",
+      "assetName": "AI.-20261020.zip",
+      "category": "文档",
+      "platform": "Windows",
+      "size": "12.1 KB",
+      "updated": "2026-10-20",
+      "description": "暂无说明。",
+      "url": "https://github.com/yl5408/yl5408-files/releases/download/%E5%A4%9Aai%E9%A1%B9%E7%9B%AE%E5%8D%8F%E4%BD%9C%E6%A8%A1%E6%9D%BF-20261020-v1-0-0/AI.-20261020.zip",
+      "checksum": "SHA256: cefa94623a34f51faab074868303e149307ad7c2cca647f13c4a384c67a37fa8",
+      "status": "ready"
+    },
+    {
       "id": "谷歌插件瀑布流-v1-0-0",
       "name": "谷歌插件瀑布流",
       "version": "v1.0.0",
