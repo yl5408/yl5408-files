@@ -1,6 +1,21 @@
 {
   "files": [
     {
+      "id": "raksmart-自建-vps-加密-v1-0-0",
+      "name": "RAKsmart 自建 VPS（加密）",
+      "version": "v1.0.0",
+      "releaseTag": "raksmart-自建-vps-加密-v1-0-0",
+      "assetName": "RAKsmart.VPS.rar",
+      "category": "软件",
+      "platform": "Windows",
+      "size": "558 B",
+      "updated": "2026-12-02",
+      "description": "暂无说明。",
+      "url": "https://github.com/yl5408/yl5408-files/releases/download/raksmart-%E8%87%AA%E5%BB%BA-vps-%E5%8A%A0%E5%AF%86-v1-0-0/RAKsmart.VPS.rar",
+      "checksum": "SHA256: 08641103b94fd022f720e917d17f18c9f3cabd0aee8e2e1f6f090330fab885a6",
+      "status": "ready"
+    },
+    {
       "id": "多ai项目协作模板-20261020-v1-0-0",
       "name": "多AI项目协作模板-20261020",
       "version": "v1.0.0",
